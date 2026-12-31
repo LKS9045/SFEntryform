@@ -1,0 +1,62 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store
+
+# Node.js
+node_modules/
+
+# Playwright reports and cache
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Local browser sessions
+.auth/
+playwright/.auth/
+playwright/salesforce-user-data/
+chrome-automation-profile/
+playwright-user-data/
+
+# Certificates and private keys
+certificates/
+
+# Test reports
+reports/
+
+# Environment variables and secrets
+.env
+.env.*
